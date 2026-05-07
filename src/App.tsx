@@ -114,7 +114,7 @@ function WhatsAppButton({ size = 'md' }: { size?: 'md' | 'lg' }) {
 			href={WHATSAPP_HREF}
 			target="_blank"
 			rel="noopener noreferrer"
-			className={`inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-[#25D366] to-[#128C7E] text-white font-bold transition shadow-[0_0_40px_rgba(37,211,102,0.3)] hover:shadow-[0_0_60px_rgba(37,211,102,0.45)] hover:-translate-y-0.5 ${
+			className={`cta-pulse-wa inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-[#25D366] to-[#128C7E] text-white font-bold transition hover:-translate-y-0.5 ${
 				big ? 'h-13 sm:h-14 px-7 sm:px-9 text-base' : 'h-12 sm:h-14 px-5 sm:px-7 text-[15px] sm:text-base'
 			}`}
 		>
@@ -132,7 +132,7 @@ function TelegramButton({ size = 'md' }: { size?: 'md' | 'lg' }) {
 			href={TELEGRAM_HREF}
 			target="_blank"
 			rel="noopener noreferrer"
-			className={`inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-[#2AABEE] to-[#229ED9] text-white font-bold transition shadow-[0_0_40px_rgba(42,171,238,0.3)] hover:shadow-[0_0_60px_rgba(42,171,238,0.45)] hover:-translate-y-0.5 ${
+			className={`cta-pulse-tg inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-[#2AABEE] to-[#229ED9] text-white font-bold transition hover:-translate-y-0.5 ${
 				big ? 'h-13 sm:h-14 px-7 sm:px-9 text-base' : 'h-12 sm:h-14 px-5 sm:px-7 text-[15px] sm:text-base'
 			}`}
 		>

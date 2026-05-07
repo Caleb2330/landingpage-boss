@@ -64,3 +64,49 @@ body {
 		transparent 60%
 	);
 }
+
+/* ── CTA pulsing glow (attention-grabbing, polite) ────────── */
+/* Inner glow breathes + outer ring expands and fades like a sonar ping. */
+@keyframes ctaPulseWhatsApp {
+	0%, 100% {
+		box-shadow:
+			0 0 30px rgba(37, 211, 102, 0.30),
+			0 0 0 0 rgba(37, 211, 102, 0.55);
+	}
+	50% {
+		box-shadow:
+			0 0 55px rgba(37, 211, 102, 0.55),
+			0 0 0 14px rgba(37, 211, 102, 0);
+	}
+}
+@keyframes ctaPulseTelegram {
+	0%, 100% {
+		box-shadow:
+			0 0 30px rgba(42, 171, 238, 0.30),
+			0 0 0 0 rgba(42, 171, 238, 0.55);
+	}
+	50% {
+		box-shadow:
+			0 0 55px rgba(42, 171, 238, 0.55),
+			0 0 0 14px rgba(42, 171, 238, 0);
+	}
+}
+.cta-pulse-wa {
+	animation: ctaPulseWhatsApp 2.2s ease-in-out infinite;
+}
+.cta-pulse-tg {
+	animation: ctaPulseTelegram 2.2s ease-in-out infinite;
+}
+/* Pause the pulse while the user is hovering — they've found the target,
+   no need to keep waving. The hover styles on the button take over. */
+.cta-pulse-wa:hover,
+.cta-pulse-tg:hover {
+	animation-play-state: paused;
+}
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+	.cta-pulse-wa,
+	.cta-pulse-tg {
+		animation: none;
+	}
+}
